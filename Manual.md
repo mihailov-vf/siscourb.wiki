@@ -9,10 +9,13 @@ O SisCoUrb é um meio fácil e rápido de informar a todos os cidadãos, órgão
     * [Funcionalidades futuras](#funcionalidades-futuras)
 * [Telas do sistema](#telas-do-sistema)
     * [Mapa - Tela Inicial](#mapa---tela-inicial)
+    * [Chamados](#chamados)
+        * [Visualizar chamado](#visualizar-chamado)
+        * [Alterar status](#alterar-status)
+        * [Adicionar comentário](#adicionar-comentário)
+    * [Login](#login)
     * [Cadastro](#cadastro)
     * [Perfil](#perfil)
-    * [Mapa](#mapa)
-    * [Chamados](#chamados)
 
 ##Funcionalidades
 Esta é uma lista das atuais funcionalidades e propostas para as próximas versões do sistema. Para ver detalhes de cada funcionalidade, clique no link que a acompanha.
@@ -76,21 +79,30 @@ Ou caso esteja logado, também conseguirá acessar uma lista de todos os seu cha
 #### Visualizar chamado
 Ao clicar em um chamado, poderá ver o restante das informações, o andamento e os comentários dos usuários.
 
+#### Alterar status
 
-
-#### Comentar chamado
+#### Adicionar comentário
 
 ### Login
 
+![Aba login](#)
 
 ### Cadastro
+
+![Aba cadastro](#)
+
 Para acessar todas as funcionalidades do sistema, é necessário realizar o cadastro de usuário, preenchendo os dados como consta na imagem a seguir:
+
 ![Cadastro de usuário](#)
 
 ### Perfil
+
+![Aba perfil](#)
+
 No perfil de usuário é possível visualizar e alterar os dados do usuário, como nome de exibição, email de contato e senha.
 
 ![Perfil de usuário](#)
+
 ![Editar Perfil](#)
 
 ***Nota:*** Lembramos que o seu email também é usado como identificação de usuário. Ao mudar seu email também deve informar seu novo email ao logar no sistema.
