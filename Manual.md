@@ -17,23 +17,24 @@ O SisCoUrb é um meio fácil e rápido de informar a todos os cidadãos, órgão
     * [Cadastro](#cadastro)
     * [Perfil](#perfil)
 
-##Funcionalidades
+#Funcionalidades
 Esta é uma lista das atuais funcionalidades e propostas para as próximas versões do sistema. Para ver detalhes de cada funcionalidade, clique no link que a acompanha.
 
-### Funcionalidades existentes
+## Funcionalidades existentes
 Através do SisCoUrb é possível:
 * Visualizar todos os chamados abertos em um mapa;
 * Abrir novos chamados e acompanhar seu andamento;
 * Enviar comentários e sugestões sobre o andamento da resolução de um problema;
 
-### Funcionalidades futuras:
+## Funcionalidades futuras:
 * Acesso via aplicativo;
 * Chamados
     * Apoiar um chamado (Classificação de 1 a 5) para o Ranking de importância;
     * Adicionar novas categorias por votação pública;
     * Resposta direta a comentários;
     * Classificação de comentários;
-* Criar grupos comunitários
+* Grupos
+    * Criar grupos comunitários
     * Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
     * Adotar um chamado (Aceitar o compromisso de atender a uma necessidade);
 * Usuário
@@ -41,10 +42,10 @@ Através do SisCoUrb é possível:
     * Resumo de resultados dos meus chamados;
     * Notificações de mensagens e andamento dos chamados;
 
-## Telas do sistema
-Aqui encontra-s um resumo de utilização das telas do sistema:
+# Telas do sistema
+Aqui encontra-se um resumo de utilização das telas do sistema:
 
-### Mapa - Tela Inicial
+## Mapa - Tela Inicial
 O mapa é a nossa tela inicial, e pode ser acessado diretamente pelo [endereço principal]() do nosso site, ou no menu pelo nome do site:
 
 ![Menu do site](#)
@@ -63,7 +64,7 @@ E abrir nossos próprios chamados:
 
 ***Nota:*** Para abrir novos chamados é necessário estar logado, caso já seja um usuário, ou realizar [cadastro](#cadastro) no sistema.
 
-### Chamados
+## Chamados
 Na aba de chamados conseguimos visualizar uma lista dos chamados mais recentes do sistema.
 
 ![Aba chamados](#)
@@ -76,18 +77,18 @@ Ou caso esteja logado, também conseguirá acessar uma lista de todos os seu cha
 
 ![Meus chamados](#)
 
-#### Visualizar chamado
+### Visualizar chamado
 Ao clicar em um chamado, poderá ver o restante das informações, o andamento e os comentários dos usuários.
 
-#### Alterar status
+### Alterar status
 
-#### Adicionar comentário
+### Adicionar comentário
 
-### Login
+## Login
 
 ![Aba login](#)
 
-### Cadastro
+## Cadastro
 
 ![Aba cadastro](#)
 
@@ -95,7 +96,7 @@ Para acessar todas as funcionalidades do sistema, é necessário realizar o cada
 
 ![Cadastro de usuário](#)
 
-### Perfil
+## Perfil
 
 ![Aba perfil](#)
 
@@ -106,3 +107,4 @@ No perfil de usuário é possível visualizar e alterar os dados do usuário, co
 ![Editar Perfil](#)
 
 ***Nota:*** Lembramos que o seu email também é usado como identificação de usuário. Ao mudar seu email também deve informar seu novo email ao logar no sistema.
+
