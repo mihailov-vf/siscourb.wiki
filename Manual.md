@@ -27,16 +27,19 @@ Através do SisCoUrb é possível:
 * Enviar comentários e sugestões sobre o andamento da resolução de um problema;
 
 ## Funcionalidades futuras:
-* Acesso via aplicativo;
+* Acesso via aplicativo (iOS/Android);
+* Necessidades
+    * Adicionar novas categorias de necessidades por votação pública;
 * Chamados
-    * Apoiar um chamado (Classificação de 1 a 5) para o Ranking de importância;
-    * Adicionar novas categorias por votação pública;
+    * Apoiar um chamado (Classificação de 1 a 5) para ranquear os chamados;
     * Resposta direta a comentários;
     * Classificação de comentários;
 * Grupos
-    * Criar grupos comunitários
+    * Criar grupos comunitários;
     * Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
     * Adotar um chamado (Aceitar o compromisso de atender a uma necessidade);
+* Organizações
+    * Comunicação com os órgãos públicos e entitades prestadoras de serviços;
 * Usuário
     * Maior customização do perfil;
     * Resumo de resultados dos meus chamados;
