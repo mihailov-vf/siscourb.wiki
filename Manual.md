@@ -51,63 +51,74 @@ Aqui encontra-se um resumo de utilização das telas do sistema:
 ## Mapa - Tela Inicial
 O mapa é a nossa tela inicial, e pode ser acessado diretamente pelo [endereço principal]() do nosso site, ou no menu pelo nome do site:
 
-![Menu do site](#)
+![Menu do site](https://github.com/mihailov-vf/siscourb/wiki/img/menu.png)
+![Menu do site ao logar](https://github.com/mihailov-vf/siscourb/wiki/img/menu_logado.png)
 
 No mapa temos uma visão geral dos chamados abertos ao nosso redor.
 
-![Mapa geral](#)
+![Mapa geral](https://github.com/mihailov-vf/siscourb/wiki/img/tela_inicial.png)
 
 Com ele podemos visualizar o andamento de um chamado existente:
 
-![Visualizar um chamado](#)
+![Visualizar um chamado](https://github.com/mihailov-vf/siscourb/wiki/img/tela_inicial_visualizar_chamado.png)
 
 E abrir nossos próprios chamados:
 
-![Abrir chamado](#)
+![Abrir chamado](https://github.com/mihailov-vf/siscourb/wiki/img/tela_inicial_registar_chamado.png)
 
 ***Nota:*** Para abrir novos chamados é necessário estar logado, caso já seja um usuário, ou realizar [cadastro](#cadastro) no sistema.
 
 ## Chamados
 Na aba de chamados conseguimos visualizar uma lista dos chamados mais recentes do sistema.
 
-![Aba chamados](#)
+![Aba chamados](https://github.com/mihailov-vf/siscourb/wiki/img/menu_chamados.png)
 
-![Lista de chamados](#)
+![Lista de chamados](https://github.com/mihailov-vf/siscourb/wiki/img/tela_chamados_lista.png)
 
 Ou caso esteja logado, também conseguirá acessar uma lista de todos os seu chamados.
 
-![Aba meus chamados](#)
+![Aba meus chamados](https://github.com/mihailov-vf/siscourb/wiki/img/menu_meus_chamados.png)
 
-![Meus chamados](#)
+![Meus chamados](https://github.com/mihailov-vf/siscourb/wiki/img/tela_chamados_minha_lista.png)
 
 ### Visualizar chamado
-Ao clicar em um chamado, poderá ver o restante das informações, o andamento e os comentários dos usuários.
+Ao clicar em um chamado, seja na lista ou mapa, poderá ver o restante das informações, o andamento e os comentários dos usuários.
+
 
 ### Alterar status
+Se perceber que uma necessidade ou um problema já foi atendido, você pode alterar o status de um chamado.
+
+![Tela login](https://github.com/mihailov-vf/siscourb/wiki/img/tela_login.png)
+
+![Tela login](https://github.com/mihailov-vf/siscourb/wiki/img/tela_alterar_status.png)
 
 ### Adicionar comentário
 
 ## Login
 
-![Aba login](#)
+Para realizar o login, utilize a aba login do menu.
+
+![Aba login](https://github.com/mihailov-vf/siscourb/wiki/img/menu_login.png)
+
+![Tela login](https://github.com/mihailov-vf/siscourb/wiki/img/tela_login.png)
 
 ## Cadastro
 
-![Aba cadastro](#)
+![Aba cadastro](https://github.com/mihailov-vf/siscourb/wiki/img/menu_cadastro.png)
 
 Para acessar todas as funcionalidades do sistema, é necessário realizar o cadastro de usuário, preenchendo os dados como consta na imagem a seguir:
 
-![Cadastro de usuário](#)
+![Cadastro de usuário](https://github.com/mihailov-vf/siscourb/wiki/img/tela_cadastro.png)
 
 ## Perfil
 
-![Aba perfil](#)
+![Aba perfil](https://github.com/mihailov-vf/siscourb/wiki/img/menu_perfil.png)
 
 No perfil de usuário é possível visualizar e alterar os dados do usuário, como nome de exibição, email de contato e senha.
 
-![Perfil de usuário](#)
+![Perfil de usuário](https://github.com/mihailov-vf/siscourb/wiki/img/tela_perfil.png)
 
-![Editar Perfil](#)
+![Editar Perfil](https://github.com/mihailov-vf/siscourb/wiki/img/tela_perfil_editar.png)
 
 ***Nota:*** Lembramos que o seu email também é usado como identificação de usuário. Ao mudar seu email também deve informar seu novo email ao logar no sistema.
 
