@@ -49,7 +49,7 @@ Através do SisCoUrb é possível:
 Aqui encontra-se um resumo de utilização das telas do sistema:
 
 ## Mapa - Tela Inicial
-O mapa é a nossa tela inicial, e pode ser acessado diretamente pelo [endereço principal]() do nosso site, ou no menu pelo nome do site:
+O mapa é a nossa tela inicial, e pode ser acessado diretamente pelo [endereço principal](http://lcaung.com.br/siscourb/) do nosso site, ou no menu pelo nome do site:
 
 ![Menu do site](https://github.com/mihailov-vf/siscourb/wiki/img/menu.png)
 ![Menu do site ao logar](https://github.com/mihailov-vf/siscourb/wiki/img/menu_logado.png)
@@ -84,15 +84,24 @@ Ou caso esteja logado, também conseguirá acessar uma lista de todos os seu cha
 ### Visualizar chamado
 Ao clicar em um chamado, seja na lista ou mapa, poderá ver o restante das informações, o andamento e os comentários dos usuários.
 
+![Visualizar chamado](https://github.com/mihailov-vf/siscourb/wiki/img/tela_chamado_visualizar.png)
 
 ### Alterar status
-Se perceber que uma necessidade ou um problema já foi atendido, você pode alterar o status de um chamado.
+Se perceber que uma necessidade ou um problema já foi atendido, ou um caso em que a solução não é satisfatória e o chamado precisa ser reaberto, você pode alterar o status de um chamado através desta tela.
 
-![Tela login](https://github.com/mihailov-vf/siscourb/wiki/img/tela_login.png)
+![Alterar status](https://github.com/mihailov-vf/siscourb/wiki/img/tela_chamado_alterar_status.png)
 
-![Tela login](https://github.com/mihailov-vf/siscourb/wiki/img/tela_alterar_status.png)
+Ao clicar, aparecerá uma tela para justificar a mudança do status com um título e a descrição da justificativa.
+![Fechar chamado](https://github.com/mihailov-vf/siscourb/wiki/img/popup_chamado_fechar.png)
 
 ### Adicionar comentário
+Ao visualizar um chamado você também pode deixar sua opinião através de um comentário.
+
+![Postar comentário](https://github.com/mihailov-vf/siscourb/wiki/img/tela_chamado_comentario.png)
+
+E preenchendo os campos título e descrição, você posta seu comentário.
+
+![Formulário do comentário](https://github.com/mihailov-vf/siscourb/wiki/img/popup_comentario.png)
 
 ## Login
 
