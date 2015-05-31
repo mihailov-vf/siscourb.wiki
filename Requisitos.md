@@ -3,62 +3,92 @@
 
 **Documentação de requisitos de software**
 
+#Projeto SisCoUrb
 
-| Projeto |Versão|   Data   |
-|---------|:----:|:--------:|
-|SisCoUrb |v0.4.0|30/05/2015|
+|Versão|   Data   |
+|:----:|:--------:|
+|v0.5.0|03/06/2015|
+
 
 -----------------
+
+
 -----------------
+
 
 ## Sumário
-* Introdução
-* Descrição geral
-* Requisitos funcionais
-    * Visão geral
-    * Atores
-    * Casos de uso
-        * Usuários
-        * Necessidades
-        * Chamados
-        * Mapa
-* Requisitos não-funcionais
-    * Licença de software
-    * Controle de versão
-    * Software - Backend
-        * PHP
-        * Padrões de codificação
-        * Composer
-        * Framework e bibliotecas
-        * Testes
-        * Continuous Integration
-        * Banco de dados (Necessidades, possibilidades)
-    * Software - Frontend
-        * Interface
-        * Tecnologias
-    * Servidor
-        * Hardware
-        * Software
-        * Banco de dados
-    * Cliente
-        * Hardware
-        * Software
-        * Compatibilidade
-* Apêndices
-    * Recomendações para padrões de codificação
-    * Referências de bibliotecas
+* [Introdução](#introdução)
+* [Descrição geral](#descrição-geral)
+* [Requisitos funcionais](#requisitos-funcionais)
+    * [Visão geral](#visão-geral)
+    * [Atores](#atores)
+    * [Casos de uso](#casos-de-uso)
+        * [Usuários](#usuários)
+        * [Necessidades](#necessidades)
+        * [Chamados](#chamados)
+        * [Mapa](#mapa)
+* [Requisitos não-funcionais](#requisitos-não-funcionais)
+    * [Licença de software](#licença-de-software)
+    * [Controle de versão](#controle-de-versão)
+    * [Software - Backend](#software---backend)
+        * [PHP](#php)
+        * [Padrões de codificação](#padrões-de-codificação)
+        * [Composer](#composer)
+        * [Framework e bibliotecas](#framework-e-bibliotecas)
+        * [Testes](#testes)
+        * [Continuous Integration](#continuous-integration)
+    * [Software - Frontend](#software---frontend)
+        * [Usabilidade](#usabilidade)
+        * [Tecnologias](#tecnologias)
+    * [Servidor](#servidor)
+        * [Hardware](#hardware)
+        * [Software](#software)
+        * [Banco de dados](#banco-de-dados)
+    * [Cliente](#cliente)
+        * [Hardware](#hardware-1)
+        * [Software](#software-1)
+        * [Compatibilidade](#compatibilidade)
+* [Apêndices](#apêndices)
+    * [Recomendações para padrões de codificação](#recomendações-para-padrões-de-codificação)
+    * [Referências de bibliotecas](#referências-de-bibliotecas)
 
 -----------------
 
 # Introdução
+## Âmbito
+O projeto SisCoUrb surge com o objetivo de possibilitar uma maior interação entre a 
+população, órgãos públicos e empresas prestadoras de serviços públicos, por meio de um sistema de informação de problemas e necessidades nas cidades brasileiras.
+
+Este projeto é apoiado pelo Laboratório de Computação Aplicada da Universidade Guarulhos e  submetido para avaliação de conclusão de curso do aluno Mihailov Vasilievic Filho.
+
+## Objetivo
+Este documento é destinado aos contribuidores do projeto e constitui-se do resultado do levantamento de requisitos do sistema SisCoUrb, os padrões estabelecido para o desenvolvimento, assim como os recursos necessários para atender o seu funcionamento.
+
+## Estrutura
+O documento é estruturado em seções temáticas, iniciando-se por esta introdução. 
+
+Na seção seguinte a descrição geral do problema, seguido da proposta do projeto e suas funcionalidades.
+
+Na seção Requisitos funcionais, serão descritos através de diagramas os elementos necessários para construção das funcionalidades propostas.
+
+O próximo ponto é a explicitação das *"regras"* estabelecidas, necessidades tecnológicas e recursos para a implantação do sistema na seção Requisitos não-funcionais.
+
+Por fim encontra-se em apenso listas de links e materiais para o auxílio a compreensão dos padrões estabelecidos e do uso das tecnologias empregadas no projeto.
 
 # Descrição geral
-Projeto criado com o objetivo de possibilitar uma maior interação entre a 
-população, órgãos públicos e empresas prestadoras de serviços públicos. 
-
+*Problema
+*Justificativa
+*Aplicação
 Através de uma plataforma de registro de chamados, o cidadão pode informar 
 os problemas e necessidades onde convive e acompanhar o andamento da resolução
 pelas entidades responsáveis.
+
+##Funcionalidades
+
+##Restrições
+O projeto sempre manterá sua característica de software aberto e livre, para sua ampliação, modificação e melhoria.
+*Open service
+*Dificuldades
 
 # Requisitos funcionais
 ## Visão geral
@@ -80,7 +110,7 @@ Resumo dos casos de usos
 
 # Requisitos não-funcionais
 ## Licença de software
-O projeto SisCoUrb é e sempre será um serviço livre, onde se aplicam as licenças GPL3.0 ao código fonte, e dados abertos, sob a linceça Open Data Commons Open Database License (ODbL).
+O projeto SisCoUrb é e sempre será um serviço livre, onde se aplicam as licenças GNU General Public License (GPLv3.0) ao código fonte, e dados abertos, sob a linceça Open Data Commons Open Database License (ODbL).
 
 ## Controle de versão
 Para o controle de versão de código fonte e documentação será utilizado o sistema distribuido através da ferramenta GIT no serviço de armazenamento de código Github, visto que é amplamente conhecido e aceito pela comunidade de desenvolvedores web e conhecedores da linguagem PHP.
@@ -90,10 +120,13 @@ Para o controle de versão de código fonte e documentação será utilizado o s
 
 
 ### Padrões de codificação
-Neste projeto está sendo adotado os seguintes padrões FIG:
+Neste projeto são adotados os seguintes padrões [PHP-FIG][FIG]:
+
 * PSR-4 para os namespaces internos;
 * PSR-0 para demais dependências;
 * PSR-2 para estilo de código.
+
+[FIG]: http://www.php-fig.org/
 
 ### Dependências
 Para gerenciar as dependências do software será utilizada a ferramenta composer.
@@ -142,27 +175,32 @@ Deverá ser acessível de qualquer dispositivo com acesso a internet.
 ### Software
 SO: Linux/Windows/Mac/iOS atualizados com navegadores suportando HTML5, Javascript 1.8+, CSS 2+;
 ### Compatibilidade
-- API de geolocalização utilizada para navegadores em ambiente desktop não é compatível nos dispositivos móveis;
-    - Necessita a criação de aplicativo móvel enquanto as APIs não sejam compatíveis;
+
+* A API de geolocalização utilizada para navegadores em ambiente desktop não é compatível nos dispositivos móveis;
+    * Necessita a criação de aplicativo móvel enquanto as APIs não sejam compatíveis;
 
 # Apêndices
 ## Recomendações para padrões de codificação
 Links para referências de padrões de codificação e auxílio em alguns temas para melhores práticas de desenvolvimento:
-- PHP: [PHP do jeito certo][PHP]
-- JS: [Javascript The Right Way][JS]
-- HTML: [Sugestões de padrão de código HTML][HTML]
-- HTTP: [Referência de códigos HTTP][HTTP]
+
+* PHP: [PHP do jeito certo][PHP]
+* JS: [Javascript The Right Way][JS]
+* HTML: [Sugestões de padrão de código HTML][HTML]
+* HTTP: [Referência de códigos HTTP][HTTP]
 
 Utilizamos a notação Markdown para todos os textos de documentação:
-- Markdown: [Site][MD] [Dicas][MD2]
+
+* Markdown: [Site][MD] [Dicas][MD2]
 
 Utilizamos o PlantUML para notação UML e geração de diagramas:
-- PlantUML: [Site][PUML]
-- Plugin para IDEs: [Eclipse][PUML2], [Netbeans][PUML3]
+
+* PlantUML: [Site][PUML]
+* Plugin para IDEs: [Eclipse][PUML2], [Netbeans][PUML3]
 
 Para auxiliar a utilização do sistema de controle de versão GIT, seguem alguns links de apoio:
-- GIT: [Git Book][GIT1]
-- Github: [Tutorial][GIT2]
+
+* GIT: [Git Book][GIT]
+* Github: [Tutorial][GIT1]
 
 [GIT]: https://git-scm.com/book/pt-br/v1
 [GIT1]: https://guides.github.com/activities/hello-world/
