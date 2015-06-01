@@ -89,7 +89,7 @@ O projeto sempre manterá sua característica de software aberto e livre, para s
 
 # Requisitos funcionais
 ## Visão geral
-![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_uc_geral.svg)
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_uc_geral.png)
 
 ## Atores
 * Participantes:
