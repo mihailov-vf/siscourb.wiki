@@ -37,6 +37,7 @@ Através do SisCoUrb é possível:
     * Apoiar um chamado (Classificação de 1 a 5) para ranquear os chamados;
     * Resposta direta a comentários;
     * Classificação de comentários;
+    * Compartilhamento em redes sociais;
 * Grupos
     * Criar grupos comunitários;
     * Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
@@ -45,6 +46,7 @@ Através do SisCoUrb é possível:
     * Comunicação com os órgãos públicos e entitades prestadoras de serviços;
 * Usuário
     * Maior customização do perfil;
+    * Autenticação por serviços OAuth (Google, Facebook, Twitter);
     * Resumo de resultados dos meus chamados;
     * Notificações de mensagens e andamento dos chamados;
 

@@ -1,9 +1,6 @@
-# Requisitos
+#Documentação de requisitos de software
 
-
-**Documentação de requisitos de software**
-
-#Projeto SisCoUrb
+##Projeto SisCoUrb
 
 |Versão|   Data   |
 |:----:|:--------:|
@@ -96,11 +93,14 @@ Resumo dos casos de usos
 
 ## Atores
 * Participantes:
-    * Visitante:
-    * Usuário:
+    * Visitante: Um visitante é toda pessoa que acessa o sistema sem realizar o cadastro de usuário, obtendo acesso limitado as áreas livres do sistema;
+    * Usuário: Ao realizar o cadastro, o usuário tem acesso a todas as áreas livres e mais as áreas referentes ao seu perfil e pode realizar todas as ações que precisam confirmar a autenticação do usuário, mas não possuem restrição do sistema;
+    * Gestor: Organizador de um grupo ou organização, tem autorização de acesso a todas as áreas de um usuário e as referentes a gestão do seu grupo;
+    * Admin: Nível de usuário com acesso a todas as áreas do sistema, com o objetivo de realizar reparos e a moderação.
 
 * Serviços:
-    * Geoprocessamento:
+    * Geoprocessamento: Serviço de fornecimento de dados geográficos e/ou imagens de satélite;
+    * Autenticação (OAuth): Serviço de autenticação de usuário unificado para internet, como (OpenID, Google, Facebook)
 
 ## Casos de uso
 ### Usuários
@@ -117,7 +117,15 @@ Para o controle de versão de código fonte e documentação será utilizado o s
 
 ## Software - Backend
 ### PHP
+O PHP sendo uma linguagem amplamente conhecida pela comunidade de desenvolvedores web, foi escolhida para a codificação do SisCoUrb.
 
+Recomenda-se utilizar a versão mais recente do PHP para ter habilitado os recursos mais recentes da linguagem, como utilização de namespaces e traits, poder utilizar Frameworks e bibliotecas modernas, e melhor desempenho no processamento. No entanto a versão mínima aceita para funcionamento é a 5.4.
+
+Extensões PHP necessárias:
+
+* INTL: Biblioteca de localização/internacionalização;
+* ACP(u): Biblioteca de cache padrão do PHP e melhoria de execução por opcache;
+* JSON: Biblioteca de serialização json;
 
 ### Padrões de codificação
 Neste projeto são adotados os seguintes padrões [PHP-FIG][FIG]:
@@ -129,10 +137,11 @@ Neste projeto são adotados os seguintes padrões [PHP-FIG][FIG]:
 [FIG]: http://www.php-fig.org/
 
 ### Dependências
-Para gerenciar as dependências do software será utilizada a ferramenta composer.
+Para gerenciar as dependências do software será utilizada a ferramenta [composer](https://getcomposer.org/).
 
 ### Framework e bibliotecas
 Será utilizado o Zend Framework 2 como base para construção do projeto, em conjunto com as seguintes bibliotecas e módulos ZF2:
+
 * Doctrine: Biblioteca de mapeamento Objeto-relacional
 * jmikola/geojson: Gerador de estrutura de dados Geojson
 * Módulos ZF2:
@@ -142,12 +151,22 @@ Será utilizado o Zend Framework 2 como base para construção do projeto, em co
     4. bjy-authorize: Módulo de controle de acesso.
 
 ### Testes
-* Para os testes unitários e de interação automatizados serão utilizadas as bibliotecas PHPUnit e Mockery;
+Para os teste de software, serão adotados os conceitos da metodologia TDD, realizando testes unitários e de integração.
+Como proposta de utilização e pesquisa futuras, os conceitos da metodologia BDD, para testes funcionais e de aceitação, buscando a entrega de software com valor e qualidade.
+
+* Para os testes unitários e de integração automatizados serão utilizadas as bibliotecas PHPUnit e Mockery;
 * Para os testes funcionais e de aceitação automatizados fica a sugestão de utilizar a biblioteca Behat.
 
 ### Continuous Integration
-* A construção, execução de testes e entrega de software automatizada será realizada através do serviço [Travis CI][Travis];
-* A avaliação e medição da qualidade do software pelos serviços Scrutinizer, Coveralls e Sensiolabs onde cada um aplica critérios distintos de avaliação (Qualidade de código, resultados de testes, e evolução de bugs/patches respectivamente);
+Para poder aplicar os conceitos de Continuous Integration e garantir uma entrega contínua na evolução do software são necessárias ferramentas para automatização da construção do projeto, e execução de rotinas automatizadas. Para tal, serão utilizadas as seguintes ferramentas
+
+* A construção do projeto e execução de testes automatizados será realizada através do serviço [Travis CI][Travis];
+* A avaliação e medição da qualidade do software pelos serviços [Scrutinizer][Scrutinizer], [Sensiolabs][Sensiolabs] e [Coveralls][Coveralls], onde cada um aplica critérios distintos de avaliação (Qualidade geral do código e evolução de bugs/patches, e cobertura dos testes respectivamente);
+
+[Travis]: https://travis-ci.org
+[Scrutinizer]: https://scrutinizer-ci.com
+[Coveralls]: https://coveralls.io
+[Sensiolabs]: https://insight.sensiolabs.com/
 
 ### Banco de dados
 Ao utilizar o Doctrine ORM, também utiliza-se a camada de abstração de banco de dados do Doctrine (DBAL), que possibilita uma flexibilidade na interação com bancos de dados tanto relacionais como NoSql ao trabalhar com Orientação a objetos, permitindo uma melhor separação dos conceitos de camada de modelo e persistência.
@@ -166,16 +185,30 @@ Isso possibilita que o sistema trabalhe em qualquer banco de dados suportado pel
 
 ## Servidor
 ### Hardware
+A execução do sistema inicialmente não acarreta em grande utilização de processamento, podendo ser hospedado em um servidor físico ou virtual com configurações a exemplo: 
+- Processador 2 GHz Dual Core
+- HD com 2GB livres
+- Memória RAM de 2 GB
+- Acesso a internet
+
+No entanto, com o crescimento de acessos e demanda de processamento é necessária uma reavaliação das necessidades de hardware.
+
 ### Software
-### Banco de dados (Necessidades, possibilidades)
+* Sistema Operacional Linux, configurado para a utilização como servidor web apache;
+* Módulo _"mod_rewrite"_ do apache habilitado;
+* Configurações para utilização do PHP seguindo as necessidades citadas nos requisitos de [backend](#php).
+
+### Banco de dados
+No servidor podemos adaptar a qualquer software de SGBD compatível ao Doctrine com esforço mínimo, no entanto foi estipulado o uso do  MySQL, sendo comumente encontrado em diversos serviços de host de dados e facilmente instalado em um servidor local.
 
 ## Cliente
 ### Hardware
-Deverá ser acessível de qualquer dispositivo com acesso a internet.
-### Software
-SO: Linux/Windows/Mac/iOS atualizados com navegadores suportando HTML5, Javascript 1.8+, CSS 2+;
-### Compatibilidade
+O sistema deverá ser acessível de qualquer dispositivo com acesso a internet.
 
+### Software
+SO: Linux/Windows/Mac/iOS atualizados com navegadores suportando HTML5, Javascript 1.5+, CSS 2+;
+
+### Compatibilidade
 * A API de geolocalização utilizada para navegadores em ambiente desktop não é compatível nos dispositivos móveis;
     * Necessita a criação de aplicativo móvel enquanto as APIs não sejam compatíveis;
 
