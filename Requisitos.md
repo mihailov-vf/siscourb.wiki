@@ -89,7 +89,7 @@ O projeto sempre manterá sua característica de software aberto e livre, para s
 
 # Requisitos funcionais
 ## Visão geral
-Resumo dos casos de usos
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_uc_geral.svg)
 
 ## Atores
 * Participantes:
@@ -158,7 +158,7 @@ Como proposta de utilização e pesquisa futuras, os conceitos da metodologia BD
 * Para os testes funcionais e de aceitação automatizados fica a sugestão de utilizar a biblioteca Behat.
 
 ### Continuous Integration
-Para poder aplicar os conceitos de Continuous Integration e garantir uma entrega contínua na evolução do software são necessárias ferramentas para automatização da construção do projeto, e execução de rotinas automatizadas. Para tal, serão utilizadas as seguintes ferramentas
+Para poder aplicar os conceitos de Continuous Integration e garantir uma entrega contínua na evolução do software são necessárias ferramentas para automatização da construção do projeto, e execução de rotinas. Para tal, serão utilizadas as seguintes ferramentas
 
 * A construção do projeto e execução de testes automatizados será realizada através do serviço [Travis CI][Travis];
 * A avaliação e medição da qualidade do software pelos serviços [Scrutinizer][Scrutinizer], [Sensiolabs][Sensiolabs] e [Coveralls][Coveralls], onde cada um aplica critérios distintos de avaliação (Qualidade geral do código e evolução de bugs/patches, e cobertura dos testes respectivamente);
@@ -263,7 +263,9 @@ Links para documentação e referências das principais bibliotecas utilizadas.
     4. PHPUnit: [docs][P4]
         1. Mockery: [docs][P4.1]
 
-**Nota:** Verifique o arquivo composer.json para a lista completa de dependências.
+**Nota:** Verifique o arquivo [composer.json][1] para a lista completa de dependências.
+
+[1]: https://github.com/mihailov-vf/siscourb/blob/master/composer.json
 
 * CSS
     1. Bootstrap Framework: [site](http://getbootstrap.com/)
