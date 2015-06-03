@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="675pt" style="width:1146px;height:675px;" version="1.1" viewBox="0 0 1146 675" width="1146pt">
+    <defs>
+        <filter height="300%" id="f1" width="300%" x="-1" y="-1">
+            <feGaussianBlur result="blurOut" stdDeviation="2.0"/>
+            <feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/>
+            <feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/>
+            <feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/>
+        </filter>
+    </defs>
+    <g>
+        <text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="182" x="487.5" y="16.708">Packages Interaction</text>
+        <polygon fill="#FFFFFF" filter="url(#f1)" points="254,167.9531,329,167.9531,336,190.25,1024,190.25,1024,357.9531,254,357.9531,254,167.9531" style="stroke: #000000; stroke-width: 2.0;"/>
+        <line style="stroke: #000000; stroke-width: 2.0;" x1="254" x2="336" y1="190.25" y2="190.25"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="69" x="258" y="182.9482">Siscourb</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="685.5,194.9531,727.75,194.9531,734.75,204.9531,854.5,204.9531,854.5,234.25,685.5,234.25,685.5,194.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="685.5" x2="734.75" y1="204.9531" y2="204.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="139" x="695.5" y="220.9482">Siscourb.Application</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="890,194.9531,921.5,194.9531,928.5,204.9531,1016,204.9531,1016,234.25,890,234.25,890,194.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="890" x2="928.5" y1="204.9531" y2="204.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="96" x="900" y="220.9482">Siscourb.User</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="297.5,194.9531,331.75,194.9531,338.75,204.9531,434.5,204.9531,434.5,234.25,297.5,234.25,297.5,194.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="297.5" x2="338.75" y1="204.9531" y2="204.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="107" x="307.5" y="220.9482">Siscourb.Admin</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="469.5,194.9531,514.75,194.9531,521.75,204.9531,650.5,204.9531,650.5,234.25,469.5,234.25,469.5,194.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="469.5" x2="521.75" y1="204.9531" y2="204.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="151" x="479.5" y="220.9482">Siscourb.Organization</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="300.5,310.9531,333.25,310.9531,340.25,320.9531,431.5,320.9531,431.5,350.25,300.5,350.25,300.5,310.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="300.5" x2="340.25" y1="320.9531" y2="320.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="101" x="310.5" y="336.9482">Siscourb.Issue</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="748,310.9531,782,310.9531,789,320.9531,884,320.9531,884,350.25,748,350.25,748,310.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="748" x2="789" y1="320.9531" y2="320.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="106" x="758" y="336.9482">Siscourb.Ticket</text>
+        <ellipse cx="770" cy="55.25" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M770,63.25 L770,90.25 M757,71.25 L783,71.25 M770,90.25 L757,105.25 M770,90.25 L783,105.25 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="106" x="717" y="125.2451">Geoprocessing</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="99" x="720.5" y="41.9482">&lt;&lt;Service&gt;&gt;</text>
+        <ellipse cx="908" cy="55.25" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M908,63.25 L908,90.25 M895,71.25 L921,71.25 M908,90.25 L895,105.25 M908,90.25 L921,105.25 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="43" x="886.5" y="125.2451">OAuth</text>
+        <text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="99" x="858.5" y="41.9482">&lt;&lt;Service&gt;&gt;</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="1051,194.9531,1081,194.9531,1088,204.9531,1139,204.9531,1139,234.25,1051,234.25,1051,194.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="1051" x2="1088" y1="204.9531" y2="204.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="58" x="1061" y="220.9482">GeoJson</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="200.5,528.9531,230.5,528.9531,237.5,538.9531,267.5,538.9531,267.5,568.25,200.5,568.25,200.5,528.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="200.5" x2="237.5" y1="538.9531" y2="538.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="37" x="210.5" y="554.9482">Zend</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="110,411.9531,156,411.9531,163,421.9531,294,421.9531,294,451.25,110,451.25,110,411.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="110" x2="163" y1="421.9531" y2="421.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="154" x="120" y="437.9482">Doctrine.ORM_Module</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="157.5,310.9531,187.5,310.9531,194.5,320.9531,246.5,320.9531,246.5,350.25,157.5,350.25,157.5,310.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="157.5" x2="194.5" y1="320.9531" y2="320.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="59" x="167.5" y="336.9482">Doctrine</text>
+        <path d="M329.5,420.9531 C329.5,410.9531 380,410.9531 380,410.9531 C380,410.9531 430.5,410.9531 430.5,420.9531 L430.5,442.25 C430.5,452.25 380,452.25 380,452.25 C380,452.25 329.5,452.25 329.5,442.25 L329.5,420.9531 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <path d="M329.5,420.9531 C329.5,430.9531 380,430.9531 380,430.9531 C380,430.9531 430.5,430.9531 430.5,420.9531 " fill="none" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="81" x="339.5" y="443.9482">SiscourbDB</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="137,628.9531,167,628.9531,174,638.9531,221,638.9531,221,668.25,137,668.25,137,628.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="137" x2="174" y1="638.9531" y2="638.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="54" x="147" y="654.9482">ZfcUser</text>
+        <polygon fill="#FEFECE" filter="url(#f1)" points="6,310.9531,36,310.9531,43,320.9531,122,320.9531,122,350.25,6,350.25,6,310.9531" style="stroke: #000000; stroke-width: 1.5;"/>
+        <line style="stroke: #000000; stroke-width: 1.5;" x1="6" x2="43" y1="320.9531" y2="320.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="86" x="16" y="336.9482">BjyAuthorize</text>
+        <path d="M1046.16,235.4111 C994.039,256.7061 912.143,290.1691 861.39,310.9071 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="1050.79,233.5171,1040.9452,233.2345,1046.1645,235.4158,1043.9832,240.6352,1050.79,233.5171" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M770,129.2841 C770,152.1611 770,177.9731 770,194.9101 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M777.493,234.0231 C785.446,253.7311 798.028,284.9131 806.63,306.2321 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="808.51,310.8911,808.8537,301.0483,806.64,306.254,801.4343,304.0403,808.51,310.8911" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M254.454,229.7911 C244.339,249.0091 226.263,283.3521 214.201,306.2711 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="211.763,310.9031,219.4951,304.8028,214.0923,306.4788,212.4162,301.076,211.763,310.9031" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="237" y="277.02">use service</text>
+        <path d="M235.48,350.0741 C265.236,366.6241 308.778,390.8411 340.285,408.3641 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="344.843,410.8991,338.9223,403.0286,340.4735,408.4686,335.0335,410.0198,344.843,410.8991" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M202,355.2691 C202,372.6601 202,395.9001 202,411.9151 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="202,350.0741,198,359.0741,202,355.0741,206,359.0741,202,350.0741" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M207.213,451.1861 C212.722,470.9831 221.424,502.2581 227.406,523.7571 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="228.79,528.7281,230.229,518.985,227.4487,523.9114,222.5223,521.1311,228.79,528.7281" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M220.771,573.0251 C211.141,590.1844 198.28,613.0989 189.385,628.9481 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="223.395,568.3485,215.502,574.2392,220.9479,572.7088,222.4784,578.1546,223.395,568.3485" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M67.1965,350.1301 C71.5538,374.0791 80.1884,416.7241 92,451.9531 C113.531,516.1701 148.519,588.0742 166.877,624.1472 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="169.247,628.7854,168.7135,618.951,166.9718,624.3331,161.5898,622.5913,169.247,628.7854" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="111" y="495.02">extends</text>
+        <path d="M178.708,628.9122 C178.55,605.5298 178.97,564.1281 183,528.9531 C185.86,503.9881 191.711,475.8361 196.168,456.4111 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="197.385,451.1741,191.4521,459.0354,196.2535,456.0444,199.2445,460.8458,197.385,451.1741" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M89.9567,350.0741 C113.28,366.8061 147.527,391.3741 172.012,408.9401 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="176.16,411.9151,171.1783,403.4191,172.0971,409.0008,166.5154,409.9197,176.16,411.9151" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M254.061,217.9721 C234.885,224.2301 184.831,241.6041 147,263.9531 C125.874,276.4331 104.1804,293.7391 88.272,307.4281 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="84.356,310.8251,93.7757,307.9494,88.133,307.5488,88.5336,301.9062,84.356,310.8251" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="72" x="148" y="277.02">use service</text>
+        <path d="M950.898,233.9861 C948.528,256.5201 945,295.7241 945,329.4531 C945,329.4531 945,329.4531 945,549.4531 C945,622.2752 393.264,642.0775 226.302,646.4028 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="221.001,646.5383,230.1009,650.3056,225.9993,646.4098,229.8952,642.3082,221.001,646.5383" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="946" y="436.02">extends</text>
+    </g>
+</svg>

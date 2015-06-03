@@ -6,13 +6,6 @@
 |:----:|:--------:|
 |v0.5.0|03/06/2015|
 
-
------------------
-
-
------------------
-
-
 ## Sumário
 * [Introdução](#introdução)
 * [Descrição geral](#descrição-geral)
@@ -49,8 +42,6 @@
     * [Recomendações para padrões de codificação](#recomendações-para-padrões-de-codificação)
     * [Referências de bibliotecas](#referências-de-bibliotecas)
 
------------------
-
 # Introdução
 ## Âmbito
 O projeto SisCoUrb surge com o objetivo de possibilitar uma maior interação entre a 
@@ -81,11 +72,30 @@ os problemas e necessidades onde convive e acompanhar o andamento da resolução
 pelas entidades responsáveis.
 
 ##Funcionalidades
+Acesso via aplicativo (iOS/Android);
+Necessidades
+Adicionar novas categorias de necessidades por votação pública;
+Chamados
+Apoiar um chamado (Classificação de 1 a 5) para ranquear os chamados;
+Resposta direta a comentários;
+Classificação de comentários;
+Compartilhamento em redes sociais;
+Grupos
+Criar grupos comunitários;
+Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
+Adotar um chamado (Aceitar o compromisso de atender a uma necessidade);
+Organizações
+Comunicação com os órgãos públicos e entitades prestadoras de serviços;
+Usuário
+Maior customização do perfil;
+Autenticação por serviços OAuth (Google, Facebook, Twitter);
+Resumo de resultados dos meus chamados;
+Notificações de mensagens e andamento dos chamados;
 
 ##Restrições
-O projeto sempre manterá sua característica de software aberto e livre, para sua ampliação, modificação e melhoria.
-*Open service
-*Dificuldades
+O projeto sempre manterá sua característica de software aberto e livre, para sua ampliação, modificação e melhoria. Será oferecido como um serviço aberto (Open Service) e fonte de dados públicos (Open Data), de forma a abranger uma maior aplicabilidade de seu uso a pesquisa e em diversos ramos.
+
+* Dificuldades
 
 # Requisitos funcionais
 ## Visão geral
@@ -93,20 +103,24 @@ O projeto sempre manterá sua característica de software aberto e livre, para s
 
 ## Atores
 * Participantes:
-    * Visitante: Um visitante é toda pessoa que acessa o sistema sem realizar o cadastro de usuário, obtendo acesso limitado as áreas livres do sistema;
-    * Usuário: Ao realizar o cadastro, o usuário tem acesso a todas as áreas livres e mais as áreas referentes ao seu perfil e pode realizar todas as ações que precisam confirmar a autenticação do usuário, mas não possuem restrição do sistema;
-    * Gestor: Organizador de um grupo ou organização, tem autorização de acesso a todas as áreas de um usuário e as referentes a gestão do seu grupo;
+    * Guest: Um visitante é toda pessoa que acessa o sistema sem realizar o cadastro de usuário, obtendo acesso limitado as áreas livres do sistema;
+    * User: Ao realizar o cadastro, o usuário tem acesso a todas as áreas livres e mais as áreas referentes ao seu perfil e pode realizar todas as ações que precisam confirmar a autenticação do usuário, mas não possuem restrição do sistema;
+    * Manager: O organizador de um grupo ou organização, tem autorização de acesso a todas as áreas de um usuário e as referentes a gestão do seu grupo;
     * Admin: Nível de usuário com acesso a todas as áreas do sistema, com o objetivo de realizar reparos e a moderação.
 
 * Serviços:
-    * Geoprocessamento: Serviço de fornecimento de dados geográficos e/ou imagens de satélite;
-    * Autenticação (OAuth): Serviço de autenticação de usuário unificado para internet, como (OpenID, Google, Facebook)
+    * Geoprocessing: Serviço de fornecimento de dados geográficos e/ou imagens de satélite;
+    * Auth (OAuth): Serviço de autenticação de usuário unificado para internet, como (OpenID, Google, Facebook)
 
 ## Casos de uso
 ### Usuários
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_users_uc.png)
 ### Necessidades
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_issues_uc.png)
 ### Chamados
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_tickets_uc.png)
 ### Mapa
+![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_map_uc.png)
 
 # Requisitos não-funcionais
 ## Licença de software

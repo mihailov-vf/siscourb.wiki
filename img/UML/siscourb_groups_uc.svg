@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="652pt" style="width:1047px;height:652px;" version="1.1" viewBox="0 0 1047 652" width="1047pt">
+    <defs>
+        <filter height="300%" id="f1" width="300%" x="-1" y="-1">
+            <feGaussianBlur result="blurOut" stdDeviation="2.0"/>
+            <feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/>
+            <feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/>
+            <feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/>
+        </filter>
+    </defs>
+    <g>
+        <text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="306" x="376.5" y="16.708">Group and Organization Use Cases</text>
+        <ellipse cx="696.5" cy="38.9531" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M696.5,46.9531 L696.5,73.9531 M683.5,54.9531 L709.5,54.9531 M696.5,73.9531 L683.5,88.9531 M696.5,73.9531 L709.5,88.9531 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="42" x="675.5" y="108.9482">Guest</text>
+        <ellipse cx="696.5" cy="182.9531" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M696.5,190.9531 L696.5,217.9531 M683.5,198.9531 L709.5,198.9531 M696.5,217.9531 L683.5,232.9531 M696.5,217.9531 L709.5,232.9531 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="680.5" y="252.9482">User</text>
+        <ellipse cx="634.5" cy="326.9531" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M634.5,334.9531 L634.5,361.9531 M621.5,342.9531 L647.5,342.9531 M634.5,361.9531 L621.5,376.9531 M634.5,361.9531 L647.5,376.9531 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="60" x="604.5" y="396.9482">Manager</text>
+        <ellipse cx="797.669" cy="214.4768" fill="#FEFECE" filter="url(#f1)" rx="49.669" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="66" x="764.669" y="219.1252">Group list</text>
+        <ellipse cx="446.3339" cy="501.5199" fill="#FEFECE" filter="url(#f1)" rx="63.3339" ry="15.0668" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="89" x="401.8339" y="506.1683">Group profile</text>
+        <ellipse cx="315.3614" cy="622.9768" fill="#FEFECE" filter="url(#f1)" rx="58.8614" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="79" x="275.8614" y="627.6252">Group Rate</text>
+        <ellipse cx="929.4811" cy="501.5494" fill="#FEFECE" filter="url(#f1)" rx="110.9811" ry="24.5962" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="829.4811" y="506.1978">Create Organization Request</text>
+        <ellipse cx="910.3237" cy="358.3179" fill="#FEFECE" filter="url(#f1)" rx="64.8237" ry="15.3647" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="93" x="863.8237" y="362.9663">Create Group</text>
+        <ellipse cx="691.3318" cy="501.3195" fill="#FEFECE" filter="url(#f1)" rx="92.3318" ry="20.8664" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="159" x="611.8318" y="505.9679">Group Tickets Resume</text>
+        <ellipse cx="748.4117" cy="622.9768" fill="#FEFECE" filter="url(#f1)" rx="53.9117" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="72" x="712.4117" y="627.6252">Edit Profile</text>
+        <polygon fill="#FBFB77" filter="url(#f1)" points="6,602.9531,6,643.2188,187,643.2188,187,612.9531,177,602.9531,6,602.9531" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#FBFB77" points="6,602.9531,6,643.2188,187,643.2188,187,626.9531,256.352,622.9531,187,618.9531,187,612.9531,177,602.9531,6,602.9531" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="177" x2="177" y1="602.9531" y2="612.9531"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="187" x2="177" y1="612.9531" y2="612.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="160" x="12" y="620.02">Somente usuários acima</text>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="158" x="12" y="635.1528">podem avaliar os grupos</text>
+        <polygon fill="#FBFB77" filter="url(#f1)" points="410,602.9531,410,643.2188,625,643.2188,625,612.9531,615,602.9531,410,602.9531" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#FBFB77" points="410,602.9531,410,643.2188,625,643.2188,625,626.9531,694.132,622.9531,625,618.9531,625,612.9531,615,602.9531,410,602.9531" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="615" x2="615" y1="602.9531" y2="612.9531"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="625" x2="615" y1="612.9531" y2="612.9531"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="138" x="416" y="620.02">Somente os gestores</text>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="194" x="416" y="635.1528">podem editar o perfil do grupo</text>
+        <path d="M696.5,132.2441 C696.5,145.9281 696.5,160.1291 696.5,172.7561 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="none" points="689.5,132.1451,696.5,112.1451,703.5,132.1441,689.5,132.1451" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M672.271,270.9451 C665.613,286.1951 658.516,302.4491 652.293,316.7021 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="none" points="665.954,267.9191,680.372,252.3911,678.784,273.5211,665.954,267.9191" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M717.673,101.2211 C738.039,129.8551 768.144,172.1801 784.963,195.8271 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="787.943,200.0171,785.9851,190.3648,785.0445,195.943,779.4664,195.0024,787.943,200.0171" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M675.401,107.6601 C624.359,195.2471 495.606,416.1881 457.369,481.8021 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="454.775,486.2541,462.7621,480.4917,457.2922,481.934,455.8499,476.4641,454.775,486.2541" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M427.736,519.5701 C401.335,543.6533 353.791,587.0235 329.953,608.7689 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="431.473,516.1611,422.1282,519.2714,427.7791,519.5308,427.5197,525.1817,431.473,516.1611" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="386.5" y="569.02">extends</text>
+        <path d="M712.552,240.6021 C736.24,277.0501 782.716,346.0851 828.5,399.9531 C851.122,426.5691 879.518,454.4011 900.435,474.0091 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="904.251,477.5721,900.4037,468.5058,900.5968,474.1594,894.9433,474.3525,904.251,477.5721" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M712.604,238.0791 C717.822,244.3911 723.965,250.8971 730.5,255.9531 C755.03,274.9291 766.232,271.1811 793.5,285.9531 C825.815,303.4601 861.707,325.8561 885.108,340.8771 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="889.329,343.5931,883.9255,335.3589,885.1245,340.8872,879.5961,342.0862,889.329,343.5931" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M913.158,379.1771 C916.611,404.8011 922.633,449.4891 926.323,476.8751 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="912.462,374.0111,909.6985,383.4643,913.1291,378.9664,917.627,382.397,912.462,374.0111" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="52" x="922.5" y="443.02">includes</text>
+        <path d="M604.295,382.1071 C566.448,410.4921 502.477,458.4701 468.787,483.7381 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="464.437,487.0001,474.037,484.8001,468.437,484.0001,469.237,478.4001,464.437,487.0001" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M510.231,501.4531 C535.591,501.4531 565.355,501.4531 593.351,501.4531 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="598.557,501.4531,589.557,497.4531,593.557,501.4531,589.557,505.4531,598.557,501.4531" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="52" x="528.5" y="494.52">includes</text>
+        <path d="M482.359,516.6421 C542.901,540.5981 664.196,588.5943 719.645,610.5351 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="477.4,514.6801,484.2961,521.7117,482.0491,516.5203,487.2404,514.2732,477.4,514.6801" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="625.5" y="569.02">extends</text>
+    </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="343pt" style="width:519px;height:343px;" version="1.1" viewBox="0 0 519 343" width="519pt">
+    <defs>
+        <filter height="300%" id="f1" width="300%" x="-1" y="-1">
+            <feGaussianBlur result="blurOut" stdDeviation="2.0"/>
+            <feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/>
+            <feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/>
+            <feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/>
+        </filter>
+    </defs>
+    <g>
+        <text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacingAndGlyphs" textLength="151" x="190" y="16.708">Admin Use Cases</text>
+        <ellipse cx="202.5" cy="38.9531" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M202.5,46.9531 L202.5,73.9531 M189.5,54.9531 L215.5,54.9531 M202.5,73.9531 L189.5,88.9531 M202.5,73.9531 L215.5,88.9531 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="43" x="181" y="108.9482">Admin</text>
+        <ellipse cx="121.6274" cy="310.4786" fill="#FEFECE" filter="url(#f1)" rx="115.6274" ry="25.5255" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="210" x="16.6274" y="315.127">Approve Organization Creation</text>
+        <ellipse cx="124.7002" cy="190.2932" fill="#FEFECE" filter="url(#f1)" rx="74.7002" ry="17.34" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="118" x="65.7002" y="194.9416">Ban Organization</text>
+        <ellipse cx="281.5477" cy="190.4768" fill="#FEFECE" filter="url(#f1)" rx="47.5477" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="63" x="250.0477" y="195.1252">Ban User</text>
+        <ellipse cx="438.2894" cy="190.211" fill="#FEFECE" filter="url(#f1)" rx="74.2894" ry="17.2579" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="117" x="379.7894" y="194.8594">Assign User Role</text>
+        <path d="M180.857,76.8881 C142.767,87.7561 64.7402,116.1541 32.5,172.9531 C10.2233,212.1991 50.2636,255.5338 83.6097,282.6244 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="87.6385,285.8462,83.1081,277.1012,83.7337,282.7234,78.1115,283.349,87.6385,285.8462" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M180.98,104.0091 C167.345,124.6371 150.116,150.7011 138.293,168.5861 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="135.41,172.9491,143.7096,167.6465,138.167,168.7779,137.0356,163.2354,135.41,172.9491" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M224.087,103.6971 C238.743,125.5881 257.574,153.7151 269.593,171.6681 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="272.495,176.0031,270.8117,166.2992,269.7133,171.8484,264.1641,170.75,272.495,176.0031" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M395.611,207.4181 C339.456,228.3211 240.85,265.0264 178.472,288.246 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="400.577,205.5691,390.747,204.9602,395.8911,207.3135,393.5379,212.4576,400.577,205.5691" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="45" x="308.5" y="251.02">include</text>
+        <path d="M224.279,82.3431 C265.291,102.8481 354.283,147.3451 403.686,172.0461 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#A80036" points="408.341,174.3731,402.08,166.7705,403.8689,172.1371,398.5023,173.9259,408.341,174.3731" style="stroke: #A80036; stroke-width: 1.0;"/>
+    </g>
+</svg>

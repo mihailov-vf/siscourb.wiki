@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="440pt" style="width:631px;height:440px;" version="1.1" viewBox="0 0 631 440" width="631pt">
+    <defs>
+        <filter height="300%" id="f1" width="300%" x="-1" y="-1">
+            <feGaussianBlur result="blurOut" stdDeviation="2.0"/>
+            <feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/>
+            <feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/>
+            <feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/>
+        </filter>
+    </defs>
+    <g>
+        <ellipse cx="221.5" cy="18" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M221.5,26 L221.5,53 M208.5,34 L234.5,34 M221.5,53 L208.5,68 M221.5,53 L234.5,68 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="42" x="200.5" y="87.9951">Guest</text>
+        <ellipse cx="180.5" cy="162" fill="#FEFECE" filter="url(#f1)" rx="8" ry="8" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <path d="M180.5,170 L180.5,197 M167.5,178 L193.5,178 M180.5,197 L167.5,212 M180.5,197 L193.5,212 " fill="#FEFECE" filter="url(#f1)" style="stroke: #A80036; stroke-width: 2.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="32" x="164.5" y="231.9951">User</text>
+        <ellipse cx="369.4472" cy="49.5236" fill="#FEFECE" filter="url(#f1)" rx="57.4472" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="77" x="330.9472" y="54.1721">List Tickets</text>
+        <ellipse cx="273.6543" cy="311.5236" fill="#FEFECE" filter="url(#f1)" rx="58.1543" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="78" x="234.6543" y="316.1721">View Ticket</text>
+        <ellipse cx="115.4486" cy="311.2897" fill="#FEFECE" filter="url(#f1)" rx="64.4486" ry="15.2897" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="92" x="69.4486" y="315.9382">Create Ticket</text>
+        <ellipse cx="54.2548" cy="419.0236" fill="#FEFECE" filter="url(#f1)" rx="48.2548" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="64" x="22.2548" y="423.6721">Add Note</text>
+        <ellipse cx="196.6543" cy="419.0236" fill="#FEFECE" filter="url(#f1)" rx="58.1543" ry="14.5236" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="78" x="157.6543" y="423.6721">Rate Ticket</text>
+        <ellipse cx="351.3742" cy="418.7748" fill="#FEFECE" filter="url(#f1)" rx="61.8742" ry="14.7748" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="308.8742" y="423.4233">Close Ticket</text>
+        <ellipse cx="510.5143" cy="419.2029" fill="#FEFECE" filter="url(#f1)" rx="61.5143" ry="14.7029" style="stroke: #A80036; stroke-width: 1.5;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="84" x="468.5143" y="423.8513">Open Ticket</text>
+        <polygon fill="#FBFB77" filter="url(#f1)" points="303,173.5,303,213.7656,622,213.7656,622,183.5,612,173.5,303,173.5" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="#FBFB77" points="303,173.5,303,213.7656,427.29,213.7656,294.227,297.778,435.29,213.7656,622,213.7656,622,183.5,612,173.5,303,173.5" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="612" x2="612" y1="173.5" y2="183.5"/>
+        <line style="stroke: #A80036; stroke-width: 1.0;" x1="622" x2="612" y1="183.5" y2="183.5"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="298" x="309" y="190.5669">As ações ligadas a visualização dos chamados</text>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="258" x="309" y="205.6997">requerem autorização a nível de usuário</text>
+        <path d="M204.087,110.809 C200.093,124.641 195.939,139.027 192.251,151.803 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <polygon fill="none" points="197.478,108.465,209.751,91.192,210.928,112.348,197.478,108.465" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M242.602,49.5 C265.734,49.5 288.867,49.5 311.999,49.5 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M229.625,91.125 C241.536,150.682 263.149,258.745 270.759,296.796 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M196.579,225.775 C203.957,238.811 213.327,253.737 223.5,266 C233.293,277.806 246.281,289.268 256.565,297.602 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M164.433,223.174 C151.5,246.254 133.857,277.74 123.671,295.919 " fill="none" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <path d="M239.71,326.121 C219.21,334.5906 192.628,345.9416 169.5,357 C136.469,372.7932 99.1911,393.0257 76.2684,405.7546 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="244.519,324.141,234.6739,323.8693,239.8957,326.0449,237.7201,331.2667,244.519,324.141" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="170.5" y="370.0669">extends</text>
+        <path d="M260.648,330.108 C245.386,351.0201 220.258,385.4483 206.416,404.4136 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="263.748,325.862,255.2116,330.7741,260.8006,329.9009,261.6738,335.49,263.748,325.862" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="241.5" y="370.0669">extends</text>
+        <path d="M286.5,330.084 C301.868,350.8702 327.129,385.0361 341.206,404.0772 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="283.379,325.862,285.5142,335.4766,286.352,329.8821,291.9464,330.7199,283.379,325.862" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="318.5" y="370.0669">extends</text>
+        <path d="M306.974,326.365 C327.656,335.0115 354.701,346.4613 378.5,357 C415.433,373.3551 457.762,393.0945 484.316,405.599 " fill="none" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/>
+        <polygon fill="#A80036" points="302.128,324.342,308.8924,331.5005,306.7421,326.2682,311.9743,324.1179,302.128,324.342" style="stroke: #A80036; stroke-width: 1.0;"/>
+        <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="416.5" y="370.0669">extends</text>
+    </g>
+</svg>
