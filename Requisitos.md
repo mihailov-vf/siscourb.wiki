@@ -59,43 +59,46 @@ Na seção seguinte a descrição geral do problema, seguido da proposta do proj
 
 Na seção Requisitos funcionais, serão descritos através de diagramas os elementos necessários para construção das funcionalidades propostas.
 
-O próximo ponto é a explicitação das *"regras"* estabelecidas, necessidades tecnológicas e recursos para a implantação do sistema na seção Requisitos não-funcionais.
+O próximo ponto é a explicitação das regras estabelecidas para o projeto, necessidades tecnológicas e recursos para a implantação do sistema na seção Requisitos não-funcionais.
 
 Por fim encontra-se em apenso listas de links e materiais para o auxílio a compreensão dos padrões estabelecidos e do uso das tecnologias empregadas no projeto.
 
 # Descrição geral
-*Problema
-*Justificativa
-*Aplicação
-Através de uma plataforma de registro de chamados, o cidadão pode informar 
-os problemas e necessidades onde convive e acompanhar o andamento da resolução
-pelas entidades responsáveis.
+Em um país de vasta amplitude territorial e disparidade social como o Brasil, para se identificar os problemas de cada região, estado, cidade, ou as necessidades e anseios comuns dos cidadãos, se torna necessário um conhecimento detalhado dos anseios, e problemas encontrados pela população.
+
+O SisCoUrb propõe estreitar os laços entre cidadãos, governantes, prestadores de serviços públicos, ONGs e grupos de moradores  através de uma plataforma de registro de chamados, onde o cidadão pode informar
+ problemas e necessidades do local onde vive e acompanhar o andamento das medidas e resoluções tomadas.
+
+O sistema poderá servir como uma fonte para cruzamento de dados em pesquisas principalmente do campo social, contribuindo também para a produção de conhecimento.
+
+Essa maior comunicação entre todos os níveis e de todos os locais da sociedade brasileira, pode levar a identificação novos problemas e novas ideias a problemas antigos, maior interação entre os setores públicos e a população e qualidade nos serviços prestados. O resultado destas ações poderão contribuir para criar ondas de desenvolvimento em todas regiões do Brasil.
 
 ##Funcionalidades
-Acesso via aplicativo (iOS/Android);
-Necessidades
-Adicionar novas categorias de necessidades por votação pública;
-Chamados
-Apoiar um chamado (Classificação de 1 a 5) para ranquear os chamados;
-Resposta direta a comentários;
-Classificação de comentários;
-Compartilhamento em redes sociais;
-Grupos
-Criar grupos comunitários;
-Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
-Adotar um chamado (Aceitar o compromisso de atender a uma necessidade);
-Organizações
-Comunicação com os órgãos públicos e entitades prestadoras de serviços;
-Usuário
-Maior customização do perfil;
-Autenticação por serviços OAuth (Google, Facebook, Twitter);
-Resumo de resultados dos meus chamados;
-Notificações de mensagens e andamento dos chamados;
+
+O SisCoUrb terá a seguintes funcionalidades principais:
+
+* Mapa:
+	* Visualização de todos os chamados registrados através do mapa;
+	* Busca de endereços;
+	* Abrir um novo chamado;
+	* Alterar status de um chamado (aberto ou fechado);
+* Cadastro de Usuário:
+	* Criar perfil no sistema;
+	* Editar os dados de seu perfil;
+* Chamados:
+	* Listagem dos chamados abertos;
+	* Listagem dos chamados criados pelo próprio usuário;
+	* O usuário pode adicionar comentários sobre a situação do chamado;
+	* Todos os visitantes terão acesso a lista completa de chamados e necessidades existentes;
+	* Acesso a dados abertos com retorno em formato json;
+* Necessidades
+	* O usuário será capaz de cadastrar novas necessidades e problemas; [WIP - Próxima Release]
+* Grupos:
+	* Cadastro de grupos de apoio por usuários; [WIP - Próxima Release]
+	* Cadastro de Organizações prestadoras de serviço; [WIP - Próxima Release]
 
 ##Restrições
 O projeto sempre manterá sua característica de software aberto e livre, para sua ampliação, modificação e melhoria. Será oferecido como um serviço aberto (Open Service) e fonte de dados públicos (Open Data), de forma a abranger uma maior aplicabilidade de seu uso a pesquisa e em diversos ramos.
-
-* Dificuldades
 
 # Requisitos funcionais
 ## Visão geral
@@ -103,7 +106,7 @@ O projeto sempre manterá sua característica de software aberto e livre, para s
 
 ## Atores
 * Participantes:
-    * Guest: Um visitante é toda pessoa que acessa o sistema sem realizar o cadastro de usuário, obtendo acesso limitado as áreas livres do sistema;
+    * Guest: Um visitante é toda pessoa que acessa o sistema sem realizar o cadastro de usuário, obtendo acesso limitado às áreas livres do sistema;
     * User: Ao realizar o cadastro, o usuário tem acesso a todas as áreas livres e mais as áreas referentes ao seu perfil e pode realizar todas as ações que precisam confirmar a autenticação do usuário, mas não possuem restrição do sistema;
     * Manager: O organizador de um grupo ou organização, tem autorização de acesso a todas as áreas de um usuário e as referentes a gestão do seu grupo;
     * Admin: Nível de usuário com acesso a todas as áreas do sistema, com o objetivo de realizar reparos e a moderação.
@@ -114,13 +117,19 @@ O projeto sempre manterá sua característica de software aberto e livre, para s
 
 ## Casos de uso
 ### Usuários
-![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_users_uc.png)
+![Usuários](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_users_uc.png)
+
 ### Necessidades
-![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_issues_uc.png)
+![Necessidades](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_issues_uc.png)
+
 ### Chamados
-![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_tickets_uc.png)
+![Chamados](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_tickets_uc.png)
+
 ### Mapa
-![Visão geral dos casos de uso](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_map_uc.png)
+![Mapa de chamados](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_map_uc.png)
+
+## Interação entre os módulos do sistema
+![Diagrama de pacotes](https://github.com/mihailov-vf/siscourb/wiki/img/UML/siscourb_packages.png)
 
 # Requisitos não-funcionais
 ## Licença de software
@@ -175,7 +184,7 @@ Como proposta de utilização e pesquisa futuras, os conceitos da metodologia BD
 Para poder aplicar os conceitos de Continuous Integration e garantir uma entrega contínua na evolução do software são necessárias ferramentas para automatização da construção do projeto, e execução de rotinas. Para tal, serão utilizadas as seguintes ferramentas
 
 * A construção do projeto e execução de testes automatizados será realizada através do serviço [Travis CI][Travis];
-* A avaliação e medição da qualidade do software pelos serviços [Scrutinizer][Scrutinizer], [Sensiolabs][Sensiolabs] e [Coveralls][Coveralls], onde cada um aplica critérios distintos de avaliação (Qualidade geral do código e evolução de bugs/patches, e cobertura dos testes respectivamente);
+* A avaliação e medição da qualidade do software pelos serviços [Scrutinizer][Scrutinizer], [Sensiolabs Insight][Sensiolabs] e [Coveralls][Coveralls], onde cada um aplica critérios distintos de avaliação (Qualidade geral do código e evolução de bugs/patches, e cobertura dos testes respectivamente);
 
 [Travis]: https://travis-ci.org
 [Scrutinizer]: https://scrutinizer-ci.com
@@ -225,6 +234,28 @@ SO: Linux/Windows/Mac/iOS atualizados com navegadores suportando HTML5, Javascri
 ### Compatibilidade
 * A API de geolocalização utilizada para navegadores em ambiente desktop não é compatível nos dispositivos móveis;
     * Necessita a criação de aplicativo móvel enquanto as APIs não sejam compatíveis;
+
+# Melhorias Futuras
+* Acesso via aplicativo (iOS/Android);
+* Necessidades:
+    * Adicionar novas categorias de necessidades por votação pública;
+* Chamados:
+    * Apoiar um chamado (Classificação de 1 a 5) para ranquear os chamados;
+    * Resposta direta a comentários;
+    * Classificação de comentários;
+    * Compartilhamento em redes sociais;
+* Grupos:
+    * Criar grupos comunitários;
+    * Criar eventos para ações comunitárias (Ex: Limpeza de parques, reparo de brinquedos, grupos de apoio);
+    * Adotar um chamado (Aceitar o compromisso de atender a uma necessidade);
+* Organizações:
+    * Cadastro de Organizações (órgãos públicos e entitades prestadoras de serviços);
+    * Comunicação com as Organizações;
+* Usuário:
+    * Maior customização do perfil;
+    * Autenticação por serviços OAuth (Google, Facebook, Twitter);
+    * Resumo de resultados dos meus chamados;
+    * Notificações de mensagens e andamento dos chamados;
 
 # Apêndices
 ## Recomendações para padrões de codificação
